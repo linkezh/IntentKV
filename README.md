@@ -5,7 +5,7 @@ This repository contains the implementation of IntentKV, a novel KV cache evicti
 
 Liang Zhao, Xiaocheng Feng, Weihong Zhong, Lei Huang, kun Zhu, Baoxin Wang, Dayong Wu, Guoping Hu, Ting Liu, Bing Qin
 
-ACL 2026: [arxiv link]
+ACL 2026
 ## Repository Structure
 The repository contains three code bases under the following directories:
 
